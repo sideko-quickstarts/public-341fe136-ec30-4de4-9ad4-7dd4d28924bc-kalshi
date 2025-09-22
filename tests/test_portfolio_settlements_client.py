@@ -1,0 +1,146 @@
+import pydantic
+import pytest
+
+from kalshi_py import AsyncClient, Client
+from kalshi_py.environment import Environment
+from kalshi_py.types import models
+
+
+def test_list_200_success_required_only() -> None:
+    """Tests a GET request to the /portfolio/settlements endpoint.
+
+    Operation: list
+    Test Case ID: success_required_only
+    Expected Status: 200
+    Mode: Synchronous execution
+
+    Response : models.PortfolioSettlementsListResponse
+
+    Validates:
+    - Authentication requirements are satisfied
+    - All required input parameters are properly handled
+    - Response status code is correct
+    - Response data matches expected schema
+
+    This test uses example data to verify the endpoint behavior.
+    """
+    # tests calling sync method with example data
+    client = Client(environment=Environment.MOCK_SERVER)
+    response = client.portfolio.settlements.list()
+    try:
+        pydantic.TypeAdapter(models.PortfolioSettlementsListResponse).validate_python(
+            response
+        )
+        is_valid_response_schema = True
+    except pydantic.ValidationError:
+        is_valid_response_schema = False
+    assert is_valid_response_schema, "failed response type check"
+
+
+@pytest.mark.asyncio
+async def test_await_list_200_success_required_only() -> None:
+    """Tests a GET request to the /portfolio/settlements endpoint.
+
+    Operation: list
+    Test Case ID: success_required_only
+    Expected Status: 200
+    Mode: Asynchronous execution
+
+    Response : models.PortfolioSettlementsListResponse
+
+    Validates:
+    - Authentication requirements are satisfied
+    - All required input parameters are properly handled
+    - Response status code is correct
+    - Response data matches expected schema
+
+    This test uses example data to verify the endpoint behavior.
+    """
+    # tests calling async method with example data
+    client = AsyncClient(environment=Environment.MOCK_SERVER)
+    response = await client.portfolio.settlements.list()
+    try:
+        pydantic.TypeAdapter(models.PortfolioSettlementsListResponse).validate_python(
+            response
+        )
+        is_valid_response_schema = True
+    except pydantic.ValidationError:
+        is_valid_response_schema = False
+    assert is_valid_response_schema, "failed response type check"
+
+
+def test_list_200_success_all_params() -> None:
+    """Tests a GET request to the /portfolio/settlements endpoint.
+
+    Operation: list
+    Test Case ID: success_all_params
+    Expected Status: 200
+    Mode: Synchronous execution
+
+    Response : models.PortfolioSettlementsListResponse
+
+    Validates:
+    - Authentication requirements are satisfied
+    - All required input parameters are properly handled
+    - Response status code is correct
+    - Response data matches expected schema
+
+    This test uses example data to verify the endpoint behavior.
+    """
+    # tests calling sync method with example data
+    client = Client(environment=Environment.MOCK_SERVER)
+    response = client.portfolio.settlements.list(
+        cursor="string",
+        event_ticker="string",
+        limit=123,
+        max_ts=123,
+        min_ts=123,
+        ticker="string",
+    )
+    try:
+        pydantic.TypeAdapter(models.PortfolioSettlementsListResponse).validate_python(
+            response
+        )
+        is_valid_response_schema = True
+    except pydantic.ValidationError:
+        is_valid_response_schema = False
+    assert is_valid_response_schema, "failed response type check"
+
+
+@pytest.mark.asyncio
+async def test_await_list_200_success_all_params() -> None:
+    """Tests a GET request to the /portfolio/settlements endpoint.
+
+    Operation: list
+    Test Case ID: success_all_params
+    Expected Status: 200
+    Mode: Asynchronous execution
+
+    Response : models.PortfolioSettlementsListResponse
+
+    Validates:
+    - Authentication requirements are satisfied
+    - All required input parameters are properly handled
+    - Response status code is correct
+    - Response data matches expected schema
+
+    This test uses example data to verify the endpoint behavior.
+    """
+    # tests calling async method with example data
+    client = AsyncClient(environment=Environment.MOCK_SERVER)
+    response = await client.portfolio.settlements.list(
+        cursor="string",
+        event_ticker="string",
+        limit=123,
+        max_ts=123,
+        min_ts=123,
+        ticker="string",
+    )
+    try:
+        pydantic.TypeAdapter(models.PortfolioSettlementsListResponse).validate_python(
+            response
+        )
+        is_valid_response_schema = True
+    except pydantic.ValidationError:
+        is_valid_response_schema = False
+    assert is_valid_response_schema, "failed response type check"

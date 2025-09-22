@@ -1,0 +1,1337 @@
+{
+  "id": "525b51b2-3f15-42b0-b958-823d1e6ba773",
+  "tracked_paths": [
+    {
+      "editable": true,
+      "path": ".github/workflows/publish.yml"
+    },
+    {
+      "editable": true,
+      "path": ".github/workflows/run-tests.yml"
+    },
+    {
+      "editable": true,
+      "path": ".gitignore"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/client.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/environment.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/api_keys/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/api_keys/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/api_keys/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/api_keys/generate/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/api_keys/generate/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/api_keys/generate/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/cached/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/cached/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/cached/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/cached/events/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/cached/events/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/cached/events/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/cached/events/forecast_history/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/cached/events/forecast_history/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/cached/events/forecast_history/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/communications/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/communications/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/communications/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/communications/id/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/communications/id/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/communications/id/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/communications/quotes/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/communications/quotes/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/communications/quotes/accept/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/communications/quotes/accept/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/communications/quotes/accept/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/communications/quotes/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/communications/quotes/confirm/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/communications/quotes/confirm/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/communications/quotes/confirm/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/communications/rfqs/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/communications/rfqs/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/communications/rfqs/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/events/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/events/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/events/candlesticks/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/events/candlesticks/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/events/candlesticks/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/events/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/events/metadata/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/events/metadata/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/events/metadata/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/exchange/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/exchange/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/exchange/announcements/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/exchange/announcements/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/exchange/announcements/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/exchange/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/exchange/schedule/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/exchange/schedule/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/exchange/schedule/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/exchange/status/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/exchange/status/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/exchange/status/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/exchange/user_data_timestamp/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/exchange/user_data_timestamp/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/exchange/user_data_timestamp/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/incentive_programs/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/incentive_programs/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/incentive_programs/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/markets/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/markets/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/markets/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/markets/orderbook/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/markets/orderbook/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/markets/orderbook/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/markets/trades/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/markets/trades/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/markets/trades/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/milestones/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/milestones/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/milestones/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/multivariate_event_collections/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/multivariate_event_collections/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/multivariate_event_collections/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/multivariate_event_collections/lookup/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/multivariate_event_collections/lookup/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/multivariate_event_collections/lookup/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/balance/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/balance/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/balance/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/fills/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/fills/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/fills/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/order_groups/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/order_groups/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/order_groups/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/order_groups/create/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/order_groups/create/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/order_groups/create/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/order_groups/reset/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/order_groups/reset/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/order_groups/reset/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/orders/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/orders/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/orders/amend/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/orders/amend/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/orders/amend/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/orders/batched/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/orders/batched/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/orders/batched/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/orders/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/orders/decrease/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/orders/decrease/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/orders/decrease/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/orders/queue_position/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/orders/queue_position/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/orders/queue_position/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/orders/queue_positions/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/orders/queue_positions/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/orders/queue_positions/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/positions/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/positions/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/positions/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/settlements/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/settlements/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/settlements/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/summary/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/summary/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/summary/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/summary/total_resting_order_value/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/summary/total_resting_order_value/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/portfolio/summary/total_resting_order_value/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/series/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/series/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/series/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/series/markets/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/series/markets/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/series/markets/candlesticks/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/series/markets/candlesticks/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/series/markets/candlesticks/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/series/markets/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/structured_targets/README.md"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/structured_targets/__init__.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/resources/structured_targets/client.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/types/models/__init__.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/api_keys_create_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/api_keys_generate_create_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/api_keys_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/api_keys_list_response_api_keys_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/cached_events_forecast_history_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/cached_events_forecast_history_list_response_forecast_history_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/cached_events_forecast_history_list_response_forecast_history_item_percentile_points_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/communications_id_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/communications_quotes_create_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/communications_quotes_get_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/communications_quotes_get_response_quote.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/communications_quotes_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/communications_quotes_list_response_quotes_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/communications_rfqs_create_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/communications_rfqs_get_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/communications_rfqs_get_response_rfq.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/communications_rfqs_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/communications_rfqs_list_response_rfqs_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/events_candlesticks_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/events_candlesticks_list_response_market_candlesticks_item_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/events_candlesticks_list_response_market_candlesticks_item_item_price.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/events_candlesticks_list_response_market_candlesticks_item_item_yes_ask.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/events_candlesticks_list_response_market_candlesticks_item_item_yes_bid.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/events_get_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/events_get_response_event.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/events_get_response_event_markets_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/events_get_response_markets_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/events_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/events_list_response_events_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/events_list_response_events_item_markets_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/events_metadata_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/events_metadata_list_response_settlement_sources_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/exchange_announcements_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/exchange_announcements_list_response_announcements_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/exchange_schedule_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/exchange_schedule_list_response_schedule.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/exchange_schedule_list_response_schedule_maintenance_windows_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/exchange_schedule_list_response_schedule_standard_hours_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/exchange_schedule_list_response_schedule_standard_hours_item_friday_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/exchange_schedule_list_response_schedule_standard_hours_item_monday_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/exchange_schedule_list_response_schedule_standard_hours_item_saturday_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/exchange_schedule_list_response_schedule_standard_hours_item_sunday_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/exchange_schedule_list_response_schedule_standard_hours_item_thursday_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/exchange_schedule_list_response_schedule_standard_hours_item_tuesday_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/exchange_schedule_list_response_schedule_standard_hours_item_wednesday_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/exchange_status_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/exchange_user_data_timestamp_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/incentive_programs_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/incentive_programs_list_response_incentive_programs_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/markets_get_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/markets_get_response_market.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/markets_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/markets_list_response_markets_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/markets_orderbook_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/markets_orderbook_list_response_orderbook.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/markets_trades_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/markets_trades_list_response_trades_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/milestones_get_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/milestones_get_response_milestone.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/milestones_get_response_milestone_details.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/milestones_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/milestones_list_response_milestones_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/milestones_list_response_milestones_item_details.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/multivariate_event_collections_create_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/multivariate_event_collections_get_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/multivariate_event_collections_get_response_multivariate_contract.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/multivariate_event_collections_get_response_multivariate_contract_associated_events_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/multivariate_event_collections_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/multivariate_event_collections_list_response_multivariate_contracts_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/multivariate_event_collections_list_response_multivariate_contracts_item_associated_events_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/multivariate_event_collections_lookup_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/multivariate_event_collections_lookup_list_response_lookup_points_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/multivariate_event_collections_lookup_list_response_lookup_points_item_selected_markets_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/multivariate_event_collections_lookup_update_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_balance_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_fills_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_fills_list_response_fills_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_order_groups_create_create_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_order_groups_get_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_order_groups_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_order_groups_list_response_order_groups_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_orders_amend_create_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_orders_amend_create_response_old_order.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_orders_amend_create_response_order.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_orders_batched_create_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_orders_batched_create_response_orders_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_orders_batched_create_response_orders_item_error.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_orders_batched_create_response_orders_item_order.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_orders_batched_delete_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_orders_batched_delete_response_orders_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_orders_batched_delete_response_orders_item_error.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_orders_batched_delete_response_orders_item_order.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_orders_create_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_orders_create_response_order.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_orders_decrease_create_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_orders_decrease_create_response_order.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_orders_delete_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_orders_delete_response_order.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_orders_get_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_orders_get_response_order.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_orders_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_orders_list_response_orders_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_orders_queue_position_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_orders_queue_positions_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_orders_queue_positions_list_response_queue_positions_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_positions_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_positions_list_response_event_positions_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_positions_list_response_market_positions_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_settlements_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_settlements_list_response_settlements_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/portfolio_summary_total_resting_order_value_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/series_get_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/series_get_response_series.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/series_get_response_series_product_metadata.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/series_get_response_series_settlement_sources_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/series_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/series_list_response_series_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/series_list_response_series_item_product_metadata.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/series_list_response_series_item_settlement_sources_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/series_markets_candlesticks_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/series_markets_candlesticks_list_response_candlesticks_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/series_markets_candlesticks_list_response_candlesticks_item_price.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/series_markets_candlesticks_list_response_candlesticks_item_yes_ask.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/series_markets_candlesticks_list_response_candlesticks_item_yes_bid.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/structured_targets_get_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/structured_targets_get_response_structured_target.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/structured_targets_get_response_structured_target_details.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/structured_targets_list_response.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/structured_targets_list_response_structured_targets_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/models/structured_targets_list_response_structured_targets_item_details.py"
+    },
+    {
+      "editable": true,
+      "path": "kalshi_py/types/params/__init__.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/params/api_keys_create_body.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/params/api_keys_generate_create_body.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/params/communications_quotes_accept_update_body.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/params/communications_quotes_create_body.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/params/communications_rfqs_create_body.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/params/multivariate_event_collections_create_body.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/params/multivariate_event_collections_create_body_selected_markets_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/params/multivariate_event_collections_lookup_update_body.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/params/multivariate_event_collections_lookup_update_body_selected_markets_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/params/portfolio_order_groups_create_create_body.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/params/portfolio_orders_amend_create_body.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/params/portfolio_orders_batched_create_body.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/params/portfolio_orders_batched_create_body_orders_item.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/params/portfolio_orders_batched_delete_body.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/params/portfolio_orders_create_body.py"
+    },
+    {
+      "editable": false,
+      "path": "kalshi_py/types/params/portfolio_orders_decrease_create_body.py"
+    },
+    {
+      "editable": true,
+      "path": "pyproject.toml"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_api_keys_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_api_keys_generate_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_cached_events_forecast_history_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_communications_id_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_communications_quotes_accept_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_communications_quotes_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_communications_quotes_confirm_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_communications_rfqs_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_events_candlesticks_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_events_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_events_metadata_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_exchange_announcements_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_exchange_schedule_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_exchange_status_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_exchange_user_data_timestamp_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_incentive_programs_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_markets_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_markets_orderbook_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_markets_trades_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_milestones_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_multivariate_event_collections_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_multivariate_event_collections_lookup_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_portfolio_balance_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_portfolio_fills_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_portfolio_order_groups_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_portfolio_order_groups_create_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_portfolio_order_groups_reset_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_portfolio_orders_amend_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_portfolio_orders_batched_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_portfolio_orders_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_portfolio_orders_decrease_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_portfolio_orders_queue_position_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_portfolio_orders_queue_positions_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_portfolio_positions_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_portfolio_settlements_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_portfolio_summary_total_resting_order_value_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_series_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_series_markets_candlesticks_client.py"
+    },
+    {
+      "editable": false,
+      "path": "tests/test_structured_targets_client.py"
+    }
+  ]
+}
